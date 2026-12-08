@@ -1,0 +1,10 @@
+[package]
+name = "my_transcriber"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tinyasr = { git = "https://github.com/dkaraush/tinyasr.git" }
+hound = "3.5"
+eframe = "0.29"
+rfd = "0.15"
